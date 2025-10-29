@@ -1,0 +1,10 @@
+﻿Kevin Wiley
+
+
+A graph is the right structure to represent a social network because the way a graph is structured matches the way that a social network functions. In a social network, people have an account, and that account connects to friends. These friends also have their own account with their own friends. Since graphs and adjacency lists work in a similar way to this, it makes them the best option for a social network that involves user accounts and connections.
+
+
+A tree or a list would not work well for something like a social network because of the way each of them store and retrieve data. A list would not be able to store relationships between people in a meaningful way, since the items in a list are unordered and have zero connection to each other. You would most likely have to use nested lists for them to work, and even then it is pretty inefficient. Trees wouldn’t work because they simply don’t function in the way a social network would need. Trees work with having parent and child nodes, which is not helpful when making a social network.
+
+
+The only real performance trade off with printing the network is that it uses a loop to print all of the connections. This means that if the network got big, it could take time to print. Other than that there were not much trade offs.
